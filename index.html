@@ -1,12 +1,32 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trish Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Hello World</h1>
-    
+  <header class="app-bar">
+    <div class="wrap app-bar-inner">
+      <a class="brand" href="#about" id="brand">Portfolio</a>
+      <nav id="nav" aria-label="Sections"></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="panel" id="about" aria-labelledby="about-title"><div class="wrap" id="about-content"></div></section>
+    <section class="panel tint" id="projects" aria-labelledby="projects-title"><div class="wrap" id="projects-content"></div></section>
+    <section class="panel" id="education" aria-labelledby="education-title"><div class="wrap" id="education-content"></div></section>
+    <section class="panel dark" id="contact" aria-labelledby="contact-title">
+      <div class="wrap" id="contact-content"></div>
+      <footer class="wrap foot" id="footer"></footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
