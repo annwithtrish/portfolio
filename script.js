@@ -1,9 +1,6 @@
-// Loads data.json and builds the page. Edit data.json to change content.
-
 (function () {
   "use strict";
 
-  // h("div", { class: "x" }, child, "text", ...)
   function h(tag, attrs, ...children) {
     const node = document.createElement(tag);
     for (const [key, value] of Object.entries(attrs || {})) {
@@ -27,9 +24,8 @@
     );
   }
 
-  /* ---------- About ---------- */
+  //About
 
-  // Angular placeholder portrait, shown until profile.photo is set
   const PERSON = '<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="22" y="12" width="20" height="22"/><polygon points="8,64 12,46 24,38 40,38 52,46 56,64"/></svg>';
 
   function avatar(p) {
@@ -71,7 +67,7 @@
     $("#about-content").replaceChildren(h("div", { class: "about-grid" }, left, right));
   }
 
-  /* ---------- Projects: experience and skills together ---------- */
+  //Projects
 
   function renderProjects(data) {
     const list = data.projects.slice(0, 5); // five projects at most
@@ -144,7 +140,7 @@
     draw();
   }
 
-  /* ---------- Education ---------- */
+  //Education
 
   function renderEducation(data) {
     $("#education-content").replaceChildren(
@@ -162,7 +158,7 @@
     );
   }
 
-  /* ---------- Contact ---------- */
+  //Contact
 
   function renderContact(data) {
     $("#contact-content").replaceChildren(
@@ -183,12 +179,11 @@
     );
   }
 
-  /* ---------- Navbar ---------- */
+  //Navbar
 
   function renderNav(data) {
     document.title = data.site.title;
     $("#brand").replaceChildren(
-      h("span", { class: "full", text: data.profile.name }),
       h("span", { class: "short", "aria-hidden": "true", text: data.profile.initials || data.profile.name.slice(0, 2) })
     );
     $("#brand").setAttribute("aria-label", data.profile.name);
@@ -198,14 +193,6 @@
       nav.append(h("a", { href: "#" + id, "data-section": id, text: section.label }));
     }
   }
-
-  /* ---------- Scrollspy ----------
-     The active section is the last one whose top has passed a reading line
-     (30% down the visible area, below the navbar). Three details keep it honest:
-     - at the very bottom of the page the last section wins, even if it is short
-     - a nav click marks its target at once and pauses the spy until the smooth
-       scroll ends, so tabs do not flicker through the sections in between
-     - the URL hash follows the active section without adding history entries */
 
   function scrollspy() {
     const bar = $(".app-bar");
@@ -267,7 +254,7 @@
     update();
   }
 
-  /* ---------- Start ---------- */
+  //Start
 
   function showError(error) {
     console.error(error);

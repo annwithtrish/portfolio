@@ -1,0 +1,148 @@
+{
+  "site": {
+    "title": "Trisha Ann | Portfolio"
+  },
+  "sections": {
+    "about": {
+      "label": "About"
+    },
+    "projects": {
+      "label": "Projects",
+      "intro": "Projects that are related to the UN Sustainable Development Goals."
+    },
+    "education": {
+      "label": "Education"
+    },
+    "contact": {
+      "label": "Contact",
+      "intro": "Open to new work and collaborations."
+    }
+  },
+  "profile": {
+    "name": "Trisha Ann",
+    "initials": "TAGS",
+    "photo": "/img/avatar.jpeg",
+    "title": "Systems Analyst",
+    "tagline": "I build web systems that schools, field teams and communities can actually use.",
+    "about": [
+      "I design and build applications that contribute to the UN SDG 2030 Sustainable Goals.",
+      "I enjoy the places where software meets the ground through community applications."
+    ],
+    "facts": [
+      {
+        "label": "Based in",
+        "value": "Philippines"
+      },
+      {
+        "label": "Focus",
+        "value": "Web and Systems Design"
+      },
+      {
+        "label": "Also",
+        "value": "Community Based Applications"
+      },
+      {
+        "label": "Availability",
+        "value": "Open for work"
+      }
+    ]
+  },
+  "beyond": {
+    "title": "Beyond the code",
+    "items": [
+      {
+        "role": "Digital literacy volunteer",
+        "detail": "ICS SBO, 2024 to present"
+      },
+      {
+        "role": "Giya student mentor",
+        "detail": "NBSC, 2024 to 2027"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "title": "GeoGene",
+      "subtitle": "Capstone Project - Geneaology monitoring platform",
+      "description": "Tracks family lineage within Manolo Fortich, Bukidnon, Philippines",
+      "stack": [
+        "PHP",
+        "MySQL"
+      ],
+      "sdg": [
+        16
+      ],
+      "link": {
+        "label": "Repository",
+        "url": ""
+      }
+    },
+    {
+      "title": "Kamatis",
+      "subtitle": "IT35 Project",
+      "description": "A platform for monitoring logistics for tomato transport within Mindanao, Philippines",
+      "stack": [
+        "PHP",
+        "MariaDB"
+      ],
+      "sdg": [
+        2
+      ]
+    },
+    {
+      "title": "Tribal Heritage Website",
+      "subtitle": "IT24 Project",
+      "description": "A website for monitoring Indigenous People events that are sanctioned by the NCIP",
+      "stack": [
+        "HTML","CSS","JS"
+      ],
+      "sdg": [
+        16
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BS - Information Technology",
+      "school": "Northern Bukidnon State College",
+      "period": "2023 - Present",
+      "details": ""
+    }
+  ],
+  "contacts": [
+    {
+      "label": "Email",
+      "value": "satinatrishaann05@gmail.com",
+      "url": "mailto:satinatrishaann05@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "value": "github.com/annwithtrish",
+      "url": "https://github.com/annwithtrish"
+    },
+    {
+      "label": "Location",
+      "value": "Philippines",
+      "url": ""
+    }
+  ],
+  "sdgs": {
+    "1": "No Poverty",
+    "2": "Zero Hunger",
+    "3": "Good Health and Well-being",
+    "4": "Quality Education",
+    "5": "Gender Equality",
+    "6": "Clean Water and Sanitation",
+    "7": "Affordable and Clean Energy",
+    "8": "Decent Work and Economic Growth",
+    "9": "Industry, Innovation and Infrastructure",
+    "10": "Reduced Inequalities",
+    "11": "Sustainable Cities and Communities",
+    "12": "Responsible Consumption and Production",
+    "13": "Climate Action",
+    "14": "Life Below Water",
+    "15": "Life on Land",
+    "16": "Peace, Justice and Strong Institutions",
+    "17": "Partnerships for the Goals"
+  }
+}
