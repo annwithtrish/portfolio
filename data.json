@@ -21,7 +21,7 @@
   "profile": {
     "name": "Trisha Ann",
     "initials": "TAGS",
-    "photo": "https://github.com/annwithtrish/portfolio/blob/main/img/avatar.jpeg",
+    "photo": "https://raw.githubusercontent.com/annwithtrish/portfolio/refs/heads/main/img/avatar.jpeg",
     "title": "Systems Analyst",
     "tagline": "I build web systems that schools, field teams and communities can actually use.",
     "about": [
@@ -51,12 +51,20 @@
     "title": "Beyond the code",
     "items": [
       {
-        "role": "Digital literacy volunteer",
-        "detail": "ICS SBO, 2024 to present"
+        "role": "Student Representative",
+        "detail": "ICS SBO, 2024 - present"
       },
       {
-        "role": "Giya student mentor",
-        "detail": "NBSC, 2024 to 2027"
+        "role": "Student Mentor",
+        "detail": "NBSC, 2024 - 2027"
+      },
+      {
+        "role": "Performer",
+        "detail": "Koryo - Culture & Arts Group, 2026 - present"
+      },
+      {
+        "role": "Performer",
+        "detail": "Kaamulan - Manolo Fortich, April 2026"
       }
     ]
   },
